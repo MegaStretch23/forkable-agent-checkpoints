@@ -1,0 +1,77 @@
+Forkable Agent Checkpoints — License
+
+Copyright (c) 2026 John Vedovino. All rights reserved.
+
+This is a custom dual license, not a reproduction of any third-party license
+template. It is NOT legal advice — have a lawyer review it before relying on
+it for a real commercial transaction. It is structured in two tiers:
+
+  1. FREE TIER — see "Noncommercial and Evaluation Use" below.
+  2. PAID TIER — see COMMERCIAL-LICENSE.md for the $2,000/year commercial
+     license, required for any commercial use.
+
+================================================================================
+1. Noncommercial and Evaluation Use (no fee)
+================================================================================
+
+The Licensor grants you a worldwide, royalty-free, non-exclusive, non-
+transferable license to use, copy, modify, and create derivative works of
+the software in this repository ("the Software"), for any of the following
+PERMITTED PURPOSES only:
+
+  a. Personal use, for your own benefit, by you as an individual.
+  b. Educational use, by an accredited school, university, or by a student
+     or teacher for coursework or self-study.
+  c. Evaluation use, for up to ninety (90) days, to determine whether to buy
+     a commercial license under COMMERCIAL-LICENSE.md.
+  d. Noncommercial research, by an individual or nonprofit organization, not
+     intended to produce commercial advantage for anyone.
+
+Any use that is intended for, or directed toward, commercial advantage or
+monetary compensation — including use inside a for-profit company, use to
+build or operate a product or service you sell or that generates revenue for
+you or your employer, or use on behalf of a client — is NOT a permitted
+purpose under this section and requires the commercial license in
+COMMERCIAL-LICENSE.md.
+
+================================================================================
+2. Conditions
+================================================================================
+
+  a. Notices. You must keep this LICENSE file, and the copyright notice above,
+     with every copy of the Software you make or distribute.
+  b. No sublicensing. You may not grant anyone else rights to the Software
+     beyond what this license grants you directly.
+  c. Attribution in forks. If you publish a public fork of this repository,
+     its README must link back to this repository and state that it is a
+     fork, so downstream users can find the original license terms.
+
+================================================================================
+3. Termination
+================================================================================
+
+If you use the Software outside a permitted purpose, or breach any condition
+in Section 2, your license under Section 1 ends immediately. It is
+reinstated automatically if you come into full compliance within 30 days of
+learning of the breach, unless the Licensor has already terminated it by
+written notice.
+
+================================================================================
+4. No Warranty, No Liability
+================================================================================
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE LICENSOR
+BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE
+SOFTWARE OR ITS USE.
+
+================================================================================
+5. Definitions
+================================================================================
+
+"The Licensor" means John Vedovino, the copyright holder of the Software.
+"You" means the individual or entity exercising the permissions granted here.
+"Commercial advantage" means use that is part of, or in support of, any
+activity by which you or your employer charges money, raises investment,
+sells advertising, or otherwise seeks a financial return.
