@@ -9,6 +9,10 @@ click "Use this template" on GitHub (or `gh repo create --template
 <org>/forkable-agent-checkpoints my-copy`) to get your own copy with a clean
 git history, then start editing `scripted_agent()` to call your real model.
 
+## Hosted / full version
+
+This repo is the free core. The packaged kit is on Gumroad: [Forkable checkpoints for agent loops: a git snapshot per tool call (Python kit)](https://vedovino.gumroad.com/l/forkable-agent-checkpoints?utm_source=github&utm_medium=readme&utm_campaign=forkable-agent-checkpoints) ($19). Try it in the browser on the [Hugging Face Space](https://huggingface.co/spaces/JohnVeds15/forkable-agent-checkpoints).
+
 ## Quickstart
 ```
 uv run main.py --selfcheck   # proves the mechanism on the bundled demo
