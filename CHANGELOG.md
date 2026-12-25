@@ -23,5 +23,5 @@ new ones.
 ## 1.0.0 (2026-09-29)
 Initial build. See `scripts/brainstorm_builds/2026-09-29-build-forkable-checkpoints-for-agent-sessions/`
 in the jarvis repo and the Gumroad listing at
-https://vedovino.gumroad.com/l/forkable-agent-checkpoints ($19, one-time, no
+https://vedovino.gumroad.com/l/forkable-agent-checkpoints?utm_source=github&utm_medium=readme&utm_campaign=forkable-agent-checkpoints ($19, one-time, no
 license terms attached).
