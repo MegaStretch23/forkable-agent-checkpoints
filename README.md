@@ -101,7 +101,7 @@ back to this repository, ends the free-tier grant (`LICENSE` §3).
 ## Relationship to the $19 Gumroad kit
 A simpler, license-free, one-time-download version of this same mechanism
 (1.0.0, no fork-step validation or timeout handling) is sold separately on
-Gumroad: https://vedovino.gumroad.com/l/forkable-agent-checkpoints — good
+Gumroad: https://vedovino.gumroad.com/l/forkable-agent-checkpoints?utm_source=github&utm_medium=readme&utm_campaign=forkable-agent-checkpoints — good
 for a single personal project. This template is for a team that wants a
 licensed, forkable source base to build on. See `CHANGELOG.md` for the exact
 code differences between the two.
